@@ -314,10 +314,10 @@ If you find this plugin or the corresponding paper useful in your research, plea
   volume  = {18},
   number  = {9},
   pages   = {1397},
-  year    = {2026},
-  doi     = {10.3390/rs18091397}
+  year    = {2026}
 }
 ```
+
 You may also need to cite **detrex** and **DINO** if you use them in your work.
 
 ---
