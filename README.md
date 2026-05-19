@@ -317,7 +317,7 @@ If you find this plugin or the corresponding paper useful in your research, plea
   year    = {2026},
   doi     = {10.3390/rs18091397}
 }
-
+```
 You may also need to cite **detrex** and **DINO** if you use them in your work.
 
 ---
