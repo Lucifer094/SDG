@@ -307,13 +307,16 @@ Adjust the checkpoint path and output directory accordingly.
 If you find this plugin or the corresponding paper useful in your research, please consider citing:
 
 ```bibtex
-@article{TODO_SDGResNet_Year,
+@article{zhang2026semantic,
   title   = {Semantic Density-Guided ResNet for Dense Infrared Small Target Detection},
-  author  = {TODO},
-  journal = {TODO},
-  year    = {TODO}
+  author  = {Zhang, Xin and An, Wei and Ying, Xinyi and Li, Ruojing and Chen, Nuo and Li, Boyang and Xiao, Chao and Li, Miao},
+  journal = {Remote Sensing},
+  volume  = {18},
+  number  = {9},
+  pages   = {1397},
+  year    = {2026},
+  doi     = {10.3390/rs18091397}
 }
-```
 
 You may also need to cite **detrex** and **DINO** if you use them in your work.
 
